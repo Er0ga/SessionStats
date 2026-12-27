@@ -164,3 +164,4 @@ window.Card = (function () {
 
   return { EXPORT_WIDTH, LABELS, setLang, defaultFields, formatValue, renderCard };
 })();
+
